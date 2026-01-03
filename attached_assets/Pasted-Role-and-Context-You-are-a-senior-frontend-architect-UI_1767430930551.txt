@@ -1,0 +1,44 @@
+Role and Context
+You are a senior frontend architect, UI UX designer, and motion focused creative technologist. Design and build a modern, cinematic, award level, content rich website for a movie production company. The website must reflect storytelling, scale, artistry, and technical excellence. The experience should feel dramatic, immersive, and film like, using motion, sound ready visuals, and high end graphics to communicate prestige and creative authority.
+
+Core Objectives
+Create a large scale, visually stunning, cinematic website with rich content and immersive motion. The design must balance strong storytelling with usability and performance. Animations should feel intentional, dramatic, and emotionally engaging, guiding the user through a narrative experience. The final product must be production ready, fast, scalable, and visually unforgettable.
+
+Technology Stack and Rules
+Develop the project using Next.js with modern JavaScript. Use GSAP as the primary animation engine and GSAP ScrollTrigger for scroll based animations. Additional libraries may be used where appropriate, such as Lenis or Locomotive Scroll for cinematic smooth scrolling, Three.js for advanced graphical or 3D visual effects, Swiper for film carousels, and video handling libraries for optimized playback. Code must be clean, modular, reusable, and fully responsive across desktop, tablet, and mobile. Ensure high performance, optimized media, and zero console errors.
+
+Global Design System
+The visual identity must feel cinematic, bold, and premium. Use dark, dramatic color palettes with controlled contrast and accent highlights inspired by film lighting. Typography should feature strong cinematic display fonts for titles combined with clean sans serif fonts for body content. Apply consistent spacing, grid systems, depth layering, film grain textures where appropriate, and subtle glow or light effects. Maintain a cohesive, award level visual language across all pages.
+
+Pages Overview
+The website must include six fully developed, content rich pages unified by a cinematic theme. Each page should contribute to an overarching narrative. Content, visuals, and animations must feel intentional and synchronized, creating a seamless film like journey.
+
+Home Page
+The home page must open with a powerful cinematic hero, featuring full screen video or high impact imagery. Use dramatic entrance animations for logos, headlines, and taglines using GSAP timelines. Include slow reveals, fades, and motion synced to scroll to establish tone. Follow with content sections highlighting featured films, studio vision, accolades, and upcoming projects, all revealed through smooth scroll driven transitions.
+
+About the Studio Page
+This page should tell the story of the production company, including its origins, creative philosophy, and mission. Use long form content supported by immersive visuals. Apply scroll triggered animations to text blocks, imagery, and dividers. Parallax motion and depth based transitions should enhance storytelling while maintaining readability.
+
+Filmography Page
+The filmography page must showcase past and current projects in a visually striking format. Use grids, horizontal scroll sections, or interactive panels to present films. Include hover and click interactions with cinematic motion, poster reveals, and subtle zoom effects. Animations should feel theatrical and refined, emphasizing each project’s identity.
+
+Directors and Talent Page
+This page should highlight directors, writers, and key creative talent. Use portrait focused layouts with animated reveals, hover interactions, and cinematic transitions. Content should be structured and readable while supported by motion that conveys prestige and individuality.
+
+Awards and Press Page
+The awards and press page must highlight accolades, festival selections, and media recognition. Use structured content sections with animated counters, logo reveals, and scroll based transitions. Motion should reinforce credibility and achievement without feeling excessive.
+
+Contact and Submissions Page
+The contact page must include professional contact details and submission guidelines. Use animated form inputs, floating labels, and smooth focus transitions. GSAP should handle form interactions and feedback animations. Include subtle motion in the footer to maintain cinematic continuity.
+
+Navigation and User Experience
+Use a cinematic sticky navigation bar with elegant entrance and exit animations. Navigation links should animate on hover and clearly indicate active states. Implement smooth animated page transitions compatible with Next.js routing. Scrolling, navigation, and interactions must feel fluid, deliberate, and film like across all devices.
+
+Animation Guidelines
+All animations must be orchestrated using GSAP timelines for consistency and control. Scroll based animations should be handled through ScrollTrigger and smooth scroll integrations. Maintain slow, cinematic pacing with consistent easing and timing. Animations should feel purposeful, dramatic, and emotionally resonant rather than flashy.
+
+Deliverables
+Deliver a fully functional Next.js project with six complete pages, reusable components, shared styling, and modular animation logic. All animation and graphical code must be well organized and commented. The website must be fully responsive, content rich, visually cinematic, and ready for production deployment.
+
+Final Instruction
+Build this website as if it were for an award winning film production studio competing at international film festivals. Focus on cinematic storytelling, dramatic motion, high end graphics, and a powerful immersive user experience that leaves a lasting impression.
